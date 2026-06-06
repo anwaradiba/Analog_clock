@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+}
+
+.clock {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.clock img {
+    width: 80%;
+    height: auto;
+}
+
+#hour {
+    background-color: black;
+    height: 28%;
+    width: 2%;
+    position: absolute;
+    top: 22%;
+    transform-origin: bottom;
+    border-radius: 57%;
+    opacity:0.9;
+
+}
+
+#minute {
+
+    background-color: black;
+    height: 38%;
+    width: 2%;
+    position: absolute;
+    top: 13%;
+    transform-origin: bottom;
+    border-radius: 57%;
+    opacity:0.8;
+
+}
+
+#second {
+    background-color: black;
+    height: 39%;
+    width: 1%;
+    position: absolute;
+    top: 12%;
+    transform-origin: bottom;
+    opacity: 0.7;
+    border-radius: 57%;
+
+
+}
